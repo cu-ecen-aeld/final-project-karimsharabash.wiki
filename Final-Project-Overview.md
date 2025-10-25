@@ -20,13 +20,20 @@ The Target build system is Yocto
 ## Open Source Projects Used
 
 ## Previously Discussed Content
+This project will utilize the following content discussed in this course specialization:
+
+* Buildroot
+* Threading
+* Socket servers
+* Time/sleep
+* Char Device Drivers
 
 ## New Content
-
+TBD
 ## Shared Material
 
 ## Source Code Organization
-
+TBD
 ## Schedule Page
 
 https://github.com/users/karimsharabash/projects/1/views/1
