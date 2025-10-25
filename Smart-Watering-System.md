@@ -34,6 +34,3 @@ TBD
 
 ## Source Code Organization
 TBD
-## Schedule Page
-
-https://github.com/users/karimsharabash/projects/1/views/1
