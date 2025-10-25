@@ -1,6 +1,7 @@
 # Final Project Overview
 
 ## Overview
+<img width="1024" height="1024" alt="final project diagram" src="https://github.com/user-attachments/assets/93af4aa8-7a82-44cf-8636-8eeb98fee548" />
 #### Goal 
 To develop a smart plant watering system that automatically waters plants based on soil humidity levels.
 #### Motivation
