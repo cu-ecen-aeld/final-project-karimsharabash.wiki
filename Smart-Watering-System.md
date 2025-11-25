@@ -13,15 +13,15 @@ To develop a smart plant watering system that automatically waters plants based 
 The Target build system is Yocto
 
 ## Hardware Platform
-#### Selected Hardware
+
  Raspberry Pi 4 Model B
-#### Components
+## Other Hardware Components
 * Humidity sensor (to measure soil moisture)
 * Water pump (to deliver water to the plants)
 * Relay module (to control the pump)
 * Power supply and necessary wiring
 ## Open Source Projects Used
-
+None
 ## Previously Discussed Content
 This project will utilize the following content discussed in this course specialization:
 
@@ -32,8 +32,10 @@ This project will utilize the following content discussed in this course special
 * Char Device Drivers
 
 ## New Content
-TBD
+the Other hardware components interfacing
 ## Shared Material
-
+N/A
 ## Source Code Organization
-TBD
+https://github.com/cu-ecen-aeld/final-project-karimsharabash
+#Schedule Page
+https://github.com/users/karimsharabash/projects/1/views/1
