@@ -32,7 +32,8 @@ This project will utilize the following content discussed in this course special
 * Char Device Drivers
 
 ## New Content
-the Other hardware components interfacing
+1. SPI Interfacing in Linux using SPIDEV 
+2. GPIO Interfacing in Linux using LIBGPIO
 ## Shared Material
 N/A
 ## Source Code Organization
