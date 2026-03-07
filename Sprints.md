@@ -23,4 +23,4 @@
 1) Integrating and Testing
 2) Documentation and delivery
 ### Status
-**Ongoing**
+**Completed**
