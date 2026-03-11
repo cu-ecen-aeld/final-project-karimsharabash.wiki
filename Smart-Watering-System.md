@@ -38,5 +38,5 @@ This project will utilize the following content discussed in this course special
 N/A
 ## Source Code Organization
 https://github.com/cu-ecen-aeld/final-project-karimsharabash
-#Schedule Page
+## Schedule Page
 https://github.com/users/karimsharabash/projects/1/views/1
