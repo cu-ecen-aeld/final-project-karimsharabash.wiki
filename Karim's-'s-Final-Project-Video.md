@@ -2,11 +2,10 @@
 This page provides an overview of Karim Sharabash's contribution to the AESD Final Project: Smart Watering System.
 
 ## Video Outline
-See
+See https://youtube.com/shorts/g7qzgd4XIlg?feature=share
 This video demonstrates:
 
 * Overview and demo of the setup.
-* Challenges faced throughout the project.
 * Demo of the Project
 Lessons Learned.
 ## Challenges
