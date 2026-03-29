@@ -3,8 +3,8 @@ This page provides an overview of Karim Sharabash's contribution to the AESD Fin
 
 ## Video Outline
 See 
-Final Project Overview :https://youtu.be/2AT0ldVSa70
-Final Project Demo : https://youtube.com/shorts/g7qzgd4XIlg?feature=share
+* Final Project Overview :https://youtu.be/2AT0ldVSa70
+* Final Project Demo : https://youtube.com/shorts/g7qzgd4XIlg?feature=share
 
 These videos demonstrate:
 
