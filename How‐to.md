@@ -9,23 +9,25 @@ This section explains how to build the image, flash it to an SD card, and run th
 Use the provided automation script:
 
 ```bash
-./build.sh <build_dir>
+./build.sh <build_dir>```
 
 Example
 
 ```bash
 ./build.sh build
+```
 
 ### 2. Flash the Image to the SD Card
 
 ```bash
 sudo ./flash.sh <build_dir> <device>
-
+```
 Example
 ```bash
 sudo ./flash.sh build /dev/mmcblk0
-
+```
 ⚠️ Warning:
+
 `Make sure the device path is correct. Flashing will erase the entire device.`
 
 ### 3. Boot the Raspberry Pi
@@ -44,21 +46,22 @@ minicom -b 115200 -o -D /dev/ttyUSB0
 * Read Moisture Sensor Value (ADC)
 ```bash
 adc <device> <channel>
-
+```
+Example 
 ```bash
 adc /dev/spidev0.0 0
-
+```
 * Control the Water Pump
 ```bash
 pump on
-
+```
 ```bash
 pump off
-
+```
 * Run the Full Smart Watering System
 ```bash
 sws_controller
-
+```
 The controller will:
 
 * Continuously read the soil moisture sensor
